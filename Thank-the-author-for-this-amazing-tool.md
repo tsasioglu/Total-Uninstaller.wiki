@@ -1,4 +1,4 @@
 Use it like a guestbook!
 
-Thanks for making this amazing tool.  Very helpful.  ~jchristn
-On the first try I killed my VS2013, but now my system lost a lot of other crap! ~aggsol
+* Thanks for making this amazing tool.  Very helpful.  ~jchristn
+* On the first try I killed my VS2013, but now my system lost a lot of other crap! ~aggsol
